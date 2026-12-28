@@ -20,3 +20,12 @@ Part of the [Zion Tech Group](https://ziontechgroup.com) app network.
 - 🧰 [Apps Showcase](https://github.com/Zion-support/zion-support.github.io/blob/main/APPS_SHOWCASE.md) · 📰 [Latest network news (Sep 2026)](https://github.com/Zion-support/zion-support.github.io/blob/main/APP_NETWORK_LATEST.md)
 - 🚚 [Field Services & Logistics spotlight](https://github.com/Zion-support/zion-support.github.io/blob/main/APP_NETWORK_SPOTLIGHT_FIELD_LOGISTICS.md) · 🛠️ [Field Services Suite](https://github.com/Zion-support/zion-support.github.io/blob/main/FIELD_SERVICES_SUITE.md)
 - 🌐 [ziontechgroup.com](https://ziontechgroup.com/) · [Plans](https://ziontechgroup.com/plans/) · [Free online Discovery](https://ziontechgroup.com/en/discovery/#dq)
+
+## Separate fictional access expiry handoff
+
+A supplier’s access expires on 10 January, and a request for 12 January without authorized written acceptance does not extend it. Keep the original expiry and record the request, proposed date, owner and acceptance reference separately. If scope and expiry for the requested period are unconfirmed, leave that step unmarked. All four selections still need human decision; no access is granted, no values transferred.
+- English: https://ziontechgroup.com/contract-obligation-tracker/#extension-example
+- Português (Brasil): https://ziontechgroup.com/contract-obligation-tracker/index-pt-br.html#extension-example
+- Español: https://ziontechgroup.com/contract-obligation-tracker/index-es.html#extension-example
+- Français: https://ziontechgroup.com/contract-obligation-tracker/index-fr.html#extension-example
+- Deutsch: https://ziontechgroup.com/contract-obligation-tracker/index-de.html#extension-example
